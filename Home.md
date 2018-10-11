@@ -13,3 +13,7 @@
 * Analyzed PI Controller ns-3 code.
 * Intensive reading of research paper.
 * Consulted course instructor.
+
+### **Week 4 (October 7 - 13, 2018) **
+* Extensive reading of research paper.
+* Implemented code in ns-3.
