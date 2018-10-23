@@ -17,3 +17,8 @@
 ### **Week 4 (October 7 - 13, 2018)**
 * Extensive reading of research paper.
 * Implemented code in ns-3.
+
+### **Week 4 (October 14 - 20, 2018)**
+* Prepared documentation of differences between PI and Self-Tuning PI.
+* Removed all compilation errors.
+* Had discussion with course instructor.
