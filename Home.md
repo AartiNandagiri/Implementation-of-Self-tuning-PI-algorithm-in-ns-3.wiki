@@ -25,3 +25,6 @@
 
 ### **Week 5 (October 21 - 27, 2018)**
 * Updated the code.
+
+### **Week 6 (October 28 - November 3, 2018)**
+* Updated and indented the code.
